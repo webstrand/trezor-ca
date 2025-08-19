@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trezor-ca"
+version = "0.1.0"
+description = "Operate a private Certificate Authority securly signed by the Trezor hardware wallet"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "AGPL-3.0-or-later"}
+authors = [
+    {name = "webstrand", email = "webstrand@gmail.com"}
+]
+keywords = ["trezor", "certificate", "ca", "pki", "hardware-wallet"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: System Administrators",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Security :: Cryptography",
+    "Topic :: System :: Systems Administration",
+]
+
+dependencies = [
+    "cryptography>=3.4.0",
+    "trezor>=0.13.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/webstrand/trezor-ca"
+Repository = "https://github.com/webstrand/trezor-ca"
+Issues = "https://github.com/webstrand/trezor-ca/issues"
+
+[project.scripts]
+trezor-ca = "trezor_ca:main"
+
+[tool.setuptools]
+py-modules = ["trezor_ca"]
